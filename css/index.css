@@ -1,0 +1,112 @@
+:root {
+  --main-gray: #2d2d2d;
+  --main-yellow: #fdd102;
+  --alt-gray: #919191;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "Inter";
+}
+
+body {
+  width: 100%;
+  background-color: black;
+  color: whitesmoke;
+}
+
+main {
+  min-height: 100vh;
+}
+
+#welcome-div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  text-align: center;
+}
+
+#welcome-div h1 {
+  font-size: 2em;
+}
+
+#welcome-div h2 {
+  font-weight: 900;
+  font-size: 3.5em;
+  margin: 30px 0;
+  color: var(--main-yellow);
+}
+
+#welcome-div p {
+  font-size: 1.2em;
+}
+
+nav {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav button {
+  font-size: 1.2em;
+  width: 125px;
+  height: 40px;
+  border: 1px solid whitesmoke;
+  border-radius: 5px;
+  background-color: transparent;
+  color: whitesmoke;
+  transition: 0.3s ease;
+}
+
+nav button:hover,
+nav button:active {
+  color: black;
+  background-color: var(--main-yellow);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+footer {
+  width: 100%;
+  background-color: var(--alt-gray);
+  color: black;
+  height: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 500px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 375px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  a {
+    width: 90%;
+  }
+
+  nav button {
+    width: 100%;
+  }
+
+  footer {
+    margin-top: 25px;
+  }
+}

@@ -1,0 +1,251 @@
+/* FIX CLEAR BTN */
+
+:root {
+  --main-gray: #2d2d2d;
+  --main-yellow: #fdd102;
+  --main-orange: #fd5102;
+  --alt-gray: #919191;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "Inter";
+}
+
+body {
+  width: 100%;
+  background-color: var(--main-gray);
+}
+
+a {
+  text-decoration: none;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 25px 0;
+  background-color: black;
+}
+
+header h1 {
+  color: var(--main-yellow);
+  font-size: 2.5em;
+  margin: 10px 0;
+}
+
+main {
+  min-height: 100vh;
+  margin: 60px auto;
+  width: 80%;
+}
+
+main h2 {
+  text-align: center;
+  color: whitesmoke;
+  font-size: 3.3em;
+  padding: 15px 0;
+  text-shadow: 5px 5px 0px black;
+}
+
+#form-container {
+  width: 100%;
+}
+
+form {
+  background-color: whitesmoke;
+  width: 100%;
+  max-width: 600px;
+  margin: 25px auto;
+  padding: 35px 0;
+  border-radius: 10px;
+}
+
+.input-container,
+.img-input-container {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 60px;
+  align-items: flex-start;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.input-container label,
+.img-input-container label {
+  margin: 15px 0;
+  font-size: 1.2em;
+  font-weight: 700;
+}
+
+.input-container input,
+.input-container select,
+.img-input-container input {
+  font-size: 1.2em;
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid var(--main-gray);
+  padding: 5px 10px;
+}
+
+.input-container p {
+  width: 100%;
+  text-align: center;
+  padding-top: 15px;
+  font-size: 1.2em;
+}
+
+#img-input-div,
+#category-input-div {
+  display: flex;
+  width: 100%;
+  gap: 15px;
+}
+
+#test-image-btn,
+#category-add-btn {
+  font-size: 1.1em;
+  width: 100px;
+  background-color: black;
+  border: none;
+  color: whitesmoke;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+#test-image-btn:hover,
+#category-add-btn:hover {
+  background-color: var(--main-yellow);
+  color: black;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#img-container {
+  padding-top: 25px;
+}
+
+#img-container img {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+  border-radius: 15px;
+}
+
+#category-result-div {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  margin-top: 15px;
+}
+
+#category-result {
+  display: flex;
+  justify-content: flex-start;
+  gap: 7px;
+  flex-wrap: wrap;
+  flex: auto;
+}
+
+#category-result span {
+  border-radius: 50px;
+  padding: 5px 10px;
+  background: linear-gradient(45deg, var(--main-orange), var(--main-yellow));
+  background-color: #745f01;
+}
+
+#category-reset-btn {
+  width: max-content;
+}
+
+#clear-cat-btn {
+  margin: 0 auto;
+  border: none;
+  background-color: var(--main-yellow);
+  font-size: 1em;
+  border-radius: 5px;
+  width: 78.55px;
+  transition: 0.3s ease;
+}
+
+#clear-cat-btn:hover {
+  background-color: var(--main-orange);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#rating {
+  -webkit-appearance: none;
+  appearance: none;
+  outline: none;
+  border: 1px solid var(--alt-gray);
+}
+
+#rating::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--main-yellow);
+  cursor: pointer;
+}
+
+#rating::-moz-range-thumb {
+  background: var(--main-yellow);
+}
+
+#rating-div {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px;
+  font-size: 1.2em;
+}
+
+.rating-star {
+  margin-right: 5px;
+}
+
+.btn-container {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.btn-container button {
+  font-size: 1.3em;
+  padding: 5px 15px;
+  font-weight: 700;
+  border: none;
+  background-color: var(--main-yellow);
+  max-width: 300px;
+  width: 50%;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+.btn-container button:hover {
+  background-color: black;
+  color: whitesmoke;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+footer {
+  width: 100%;
+  background-color: var(--alt-gray);
+  color: black;
+  height: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 500px) {
+  .input-container,
+  .img-input-container {
+    padding: 30px 10px;
+  }
+}

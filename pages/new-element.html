@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Space | New</title>
+    <link rel="preconnect" href="https://rsms.me/">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <link rel="stylesheet" href="../css/new-element.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <h1>Personal Space</h1>
+        </a>
+    </header>
+    <main>
+        <h2>New Element</h2>
+        <div id="form-container">
+            <form>
+                <div class="input-container">
+                    <label for="title">Title</label>
+                    <input type="text" id="title" name="title" required>
+                </div>
+                <div class="input-container">
+                    <label for="author">Author</label>
+                    <input type="text" id="author" name="author" required>
+                </div>
+                <div class="input-container">
+                    <label for="item-type">Item Type</label>
+                    <select name="item-type" id="item-type">
+                        <option value="movie">Movie</option>
+                        <option value="series">Series</option>
+                        <option value="book">Book</option>
+                        <option value="videogame">Videogame</option>
+                    </select>
+                </div>
+                <div class="img-input-container">
+                    <label for="img">Image</label>
+                    <div id="img-input-div">
+                        <input type="text" name="img" id="img" required>
+                        <button type="button" id="test-image-btn">Test</button>
+                    </div>
+                    <div id="img-container"></div>
+                </div>
+                <div class="input-container">
+                    <label for="categories">Categories/Genres</label>
+                    <div id="category-input-div">
+                        <input list="categories-list" name="categories" id="categories">
+                        <button type="button" id="category-add-btn">Add</button>
+                    </div>
+                    <datalist id="categories-list">
+                        <option value="Action">
+                        <option value="Adventure">
+                        <option value="Comedy">
+                        <option value="Crime">
+                        <option value="Drama">
+                        <option value="Fantasy">
+                        <option value="Horror">
+                        <option value="Mystery">
+                        <option value="Romance">
+                        <option value="Science Fiction">
+                        <option value="Thriller">
+                        <option value="War">
+                        <option value="Western">
+                        <option value="Animation">
+                        <option value="Supernatural">
+                        <option value="Historical">
+                        <option value="Musical">
+                        <option value="Family">
+                        <option value="Biography">
+                        <option value="Documentary">
+                        <option value="Sport">
+                        <option value="Psychological">
+                        <option value="Slice of Life">
+                        <option value="Noir">
+                        <option value="Experimental">
+                        <option value="Educational">
+                        <option value="Steampunk">
+                        <option value="Cyberpunk">
+                        <option value="Survival">
+                        <option value="Post-Apocalyptic">
+                        <option value="Dystopian">
+                        <option value="Space">
+                        <option value="Superhero">
+                        <option value="Espionage">
+                        <option value="Martial Arts">
+                        <option value="Mecha">
+                        <option value="Zombies">
+                        <option value="Time Travel">
+                        <option value="Visual Novel">
+                        <option value="Puzzle">
+                        <option value="Platformer">
+                        <option value="Shooter">
+                        <option value="RPG">
+                        <option value="MMORPG">
+                        <option value="Sandbox">
+                        <option value="Strategy">
+                        <option value="Simulation">
+                        <option value="Racing">
+                        <option value="Fighting">
+                        <option value="Horror Survival">
+                        <option value="Other">
+                    </datalist>
+                    <div id="category-result-div">
+                        <div id="category-result"></div>
+                        <div id="category-reset-btn">
+                            <button type="button" id="clear-cat-btn" style="display: none;">Clear</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="input-container">
+                    <label for="rating">Rating</label>
+                    <input type="range" id="rating" name="rating" min="1" max="10" step="1" value="1">
+                    <div id="rating-div">
+                        <svg class="rating-star" width="22" height="22" viewBox="0 0 100 100">
+                            <polygon points="50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35" />
+                        </svg>
+                        <span id="entered-rating"></span>/10
+                    </div>
+                </div>
+                <div class="btn-container">
+                    <button type="button" id="submit-btn">Submit</button>
+                </div>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 <strong>Personal Space</strong> by Felipe U</p>
+    </footer>
+    <script src="../js/new-element.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Space | Series</title>
+    <link rel="preconnect" href="https://rsms.me/">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <link rel="stylesheet" href="../css/items.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <h1>Personal Space</h1>
+        </a>
+        <nav id="navigation-menu">
+            <a href="movies.html">Movies</a>
+            <a href="books.html">Books</a>
+            <a href="videogames.html">Videogames</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Series</h2>
+        <div id="search-bar-outer">
+            <div id="search-bar-inner">
+                <div id="search-div">
+                    <input id="search-input" type="text" name="search" id="search">
+                    <svg id="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="black"
+                        width="24px" height="24px">
+                        <path
+                            d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zM9.5 14C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <div id="filters"></div>
+        <div id="items-container">
+            <div id="assist-btns">
+                <a href="new-element.html?cat=series" id="add-item" class="assist-btn">
+                    <button><span>+</span> Add</button>
+                </a>
+                <a id="change-view" class="assist-btn">
+                    <button id="change-view-btn">Change view</button>
+                </a>
+            </div>
+            <div id="items">
+                <p class="no-items">No series here yet...</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 <strong>Personal Space</strong> by Felipe U</p>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
